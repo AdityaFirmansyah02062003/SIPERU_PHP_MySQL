@@ -1,0 +1,585 @@
+{
+  "pengguna": [
+    {
+      "id": "usr-peminjam-1",
+      "nimNidn": "A12.2023.07105",
+      "nama": "Muhammad Zaydan Har A",
+      "email": "a12.2023.07105@mhs.dinus.ac.id",
+      "unit": "HMPS Sistem Informasi - FIK",
+      "peran": "peminjam",
+      "passwordHash": "45cb4496e1a88847947daafbdbbfe2695a48a42415ac42275b71e915e6e1da55446833b00b71964c3b34d472469e15e2281b3415cd804fe6575a5d18266a6fbe",
+      "passwordSalt": "9b9a30a9528d7b231f68da048b64fdfc",
+      "isDataUji": true
+    },
+    {
+      "id": "usr-peminjam-2",
+      "nimNidn": "A11.2023.14890",
+      "nama": "Nadia Kusuma Wardani",
+      "email": "a11.2023.14890@mhs.dinus.ac.id",
+      "unit": "BEM Fakultas Ilmu Komputer",
+      "peran": "peminjam",
+      "passwordHash": "a99c9aff7e3e166361a4d9cf16645521c71b63f01300ec40d5a33447adce752ce4fe8bb8a175449cb251311e88419eeea5b4a86da297901cfa7b616bff1b22e1",
+      "passwordSalt": "54e5d15dabdfc6485c9034b5b773ee09",
+      "isDataUji": true
+    },
+    {
+      "id": "usr-admin-1",
+      "nimNidn": "0612048901",
+      "nama": "Drs. Hendro Wijanarko, M.Kom.",
+      "email": "bausp.ruangan@adm.dinus.ac.id",
+      "unit": "BAUSP - Biro Administrasi Umum & Sarana Prasarana",
+      "peran": "admin",
+      "passwordHash": "9a89c4b82795e0bd36defa42fc28e73982a23ed918805f59c8be1f47bb8876937c65cdf38dadc58e1f094a1e1159ad15e6bf3fedbbb5504a7a5b18ebcae5324d",
+      "passwordSalt": "bd7474eafae9e8f029fb007f97ccf77f",
+      "isDataUji": true
+    }
+  ],
+  "ruangan": [
+    {
+      "id": "rng-h51",
+      "kode": "H-5-1",
+      "nama": "Ruang Kelas Pintar H-5-1",
+      "gedung": "H",
+      "lantai": 5,
+      "nomor": "1",
+      "jenis": "Kelas",
+      "kapasitas": 50,
+      "fasilitas": [
+        "Proyektor LCD",
+        "AC Sentral",
+        "Papan Tulis Kaca",
+        "Wi-Fi Kampus",
+        "Sound System"
+      ],
+      "deskripsi": "Ruang perkuliahan dan diskusi akademik di Gedung H Lantai 5 dengan tata letak kursi modular.",
+      "aktif": true,
+      "isDataUji": true
+    },
+    {
+      "id": "rng-h52",
+      "kode": "H-5-2",
+      "nama": "Studio Multimedia H-5-2",
+      "gedung": "H",
+      "lantai": 5,
+      "nomor": "2",
+      "jenis": "Studio",
+      "kapasitas": 40,
+      "fasilitas": [
+        "PC Workstation 40 Unit",
+        "Proyektor 4K",
+        "AC Sentral",
+        "Wi-Fi Kampus",
+        "Kamera Streaming"
+      ],
+      "deskripsi": "Studio praktikum desain, rekayasa perangkat lunak, dan pelatihan teknis berbasis workstation.",
+      "aktif": true,
+      "isDataUji": true
+    },
+    {
+      "id": "rng-h34",
+      "kode": "H-3-4",
+      "nama": "Ruang Seminar FIK H-3-4",
+      "gedung": "H",
+      "lantai": 3,
+      "nomor": "4",
+      "jenis": "Seminar",
+      "kapasitas": 80,
+      "fasilitas": [
+        "Proyektor Ganda",
+        "Sound System",
+        "Mikrofon Nirkabel",
+        "AC Sentral",
+        "Podium"
+      ],
+      "deskripsi": "Ruang seminar berkapasitas menengah untuk sidang tugas akhir, workshop prodi, dan rapat koordinasi.",
+      "aktif": true,
+      "isDataUji": true
+    },
+    {
+      "id": "rng-g11",
+      "kode": "G-1-1",
+      "nama": "Auditorium Gedung G (Aula Utama)",
+      "gedung": "G",
+      "lantai": 1,
+      "nomor": "1",
+      "jenis": "Auditorium",
+      "kapasitas": 320,
+      "fasilitas": [
+        "Layar LED Besar",
+        "Sound System Konser",
+        "Podium Utama",
+        "Ruang Transit VIP",
+        "AC Sentral",
+        "Kamera Streaming"
+      ],
+      "deskripsi": "Auditorium utama Gedung G untuk seminar nasional, kuliah umum, pelantikan ormawa, dan wisuda tingkat fakultas.",
+      "aktif": true,
+      "isDataUji": true
+    },
+    {
+      "id": "rng-d21",
+      "kode": "D-2-1",
+      "nama": "Ruang Kelas D-2-1",
+      "gedung": "D",
+      "lantai": 2,
+      "nomor": "1",
+      "jenis": "Kelas",
+      "kapasitas": 45,
+      "fasilitas": [
+        "Proyektor LCD",
+        "AC Sentral",
+        "Whiteboard",
+        "Wi-Fi Kampus"
+      ],
+      "deskripsi": "Ruang kelas reguler di Gedung D Lantai 2 untuk kegiatan kuliah tambahan dan mentoring mahasiswa.",
+      "aktif": true,
+      "isDataUji": true
+    },
+    {
+      "id": "rng-d43",
+      "kode": "D-4-3",
+      "nama": "Studio Broadcast & Podcast D-4-3",
+      "gedung": "D",
+      "lantai": 4,
+      "nomor": "3",
+      "jenis": "Studio",
+      "kapasitas": 24,
+      "fasilitas": [
+        "Peredam Akustik",
+        "Lighting Studio",
+        "Kamera Streaming",
+        "Mixer Audio",
+        "AC Sentral"
+      ],
+      "deskripsi": "Studio produksi konten edukasi, webinar, dan liputan kegiatan kampus UDINUS.",
+      "aktif": true,
+      "isDataUji": true
+    },
+    {
+      "id": "rng-e32",
+      "kode": "E-3-2",
+      "nama": "Ruang Rapat & Seminar E-3-2",
+      "gedung": "E",
+      "lantai": 3,
+      "nomor": "2",
+      "jenis": "Seminar",
+      "kapasitas": 60,
+      "fasilitas": [
+        "Smart TV 75 Inci",
+        "Video Conference",
+        "AC Sentral",
+        "Wi-Fi Kampus",
+        "Sound System"
+      ],
+      "deskripsi": "Ruang seminar kolaboratif di Gedung E dengan perangkat konferensi video terintegrasi.",
+      "aktif": true,
+      "isDataUji": true
+    },
+    {
+      "id": "rng-b21",
+      "kode": "B-2-1",
+      "nama": "Ruang Kelas B-2-1 (Renovasi)",
+      "gedung": "B",
+      "lantai": 2,
+      "nomor": "1",
+      "jenis": "Kelas",
+      "kapasitas": 35,
+      "fasilitas": [
+        "Whiteboard",
+        "AC Sentral"
+      ],
+      "deskripsi": "Ruang kelas sementara dinonaktifkan untuk pemeliharaan instalasi proyektor.",
+      "aktif": false,
+      "isDataUji": true
+    }
+  ],
+  "jadwalAkademik": [
+    {
+      "id": "jdw-1",
+      "ruanganId": "rng-h51",
+      "kodeMatkul": "A12.76706",
+      "kegiatan": "Proyek Perangkat Lunak (Kelas A12.6501)",
+      "dosen": "Dr. Budi Hartono, M.Kom.",
+      "mulai": "2026-12-15T08:00:00+07:00",
+      "selesai": "2026-12-15T10:30:00+07:00",
+      "aktif": true,
+      "sumber": "Impor Administratif SIAKAD",
+      "isDataUji": true
+    },
+    {
+      "id": "jdw-2",
+      "ruanganId": "rng-h52",
+      "kodeMatkul": "A11.54302",
+      "kegiatan": "Praktikum Rekayasa Web Lanjut",
+      "dosen": "Rina Kusumawati, M.Cs.",
+      "mulai": "2026-12-15T13:00:00+07:00",
+      "selesai": "2026-12-15T15:30:00+07:00",
+      "aktif": true,
+      "sumber": "Impor Administratif SIAKAD",
+      "isDataUji": true
+    },
+    {
+      "id": "jdw-3",
+      "ruanganId": "rng-h51",
+      "kodeMatkul": "A12.76401",
+      "kegiatan": "Tata Kelola TI & Audit Sistem",
+      "dosen": "Ir. Andi Pratama, M.T.",
+      "mulai": "2026-12-16T09:00:00+07:00",
+      "selesai": "2026-12-16T11:00:00+07:00",
+      "aktif": true,
+      "sumber": "Lokal Data Uji",
+      "isDataUji": true
+    },
+    {
+      "id": "jdw-4",
+      "ruanganId": "rng-d21",
+      "kodeMatkul": "A12.76204",
+      "kegiatan": "Analisis Proses Bisnis Digital",
+      "dosen": "Siti Aminah, M.Kom.",
+      "mulai": "2026-12-17T10:00:00+07:00",
+      "selesai": "2026-12-17T12:30:00+07:00",
+      "aktif": true,
+      "sumber": "Impor Administratif SIAKAD",
+      "isDataUji": true
+    },
+    {
+      "id": "jdw-5",
+      "ruanganId": "rng-h34",
+      "kodeMatkul": "FIK-SIDANG",
+      "kegiatan": "Ujian Proposal Skripsi Gelombang II",
+      "dosen": "Tim Penguji FIK",
+      "mulai": "2026-12-18T08:30:00+07:00",
+      "selesai": "2026-12-18T12:00:00+07:00",
+      "aktif": true,
+      "sumber": "Lokal Data Uji",
+      "isDataUji": true
+    }
+  ],
+  "pengajuan": [
+    {
+      "id": "pgj-639093c2",
+      "kodeTiket": "SPR-2026-0007",
+      "peminjamId": "usr-peminjam-1",
+      "peminjamNama": "Muhammad Zaydan Har A",
+      "peminjamNimNidn": "A12.2023.07105",
+      "peminjamEmail": "a12.2023.07105@mhs.dinus.ac.id",
+      "peminjamUnit": "HMPS Sistem Informasi - FIK",
+      "ruanganId": "rng-d21",
+      "mulai": "2026-12-16T09:00:00+07:00",
+      "selesai": "2026-12-16T11:00:00+07:00",
+      "namaKegiatan": "Uji Alur Peminjaman SIPERU",
+      "keperluan": "Pengujian ujung ke ujung pengajuan peminjaman ruangan dan persetujuan admin BAUSP.",
+      "jumlahPeserta": 30,
+      "status": "DRAF",
+      "dokumen": null,
+      "keputusanTerakhir": null,
+      "riwayatKeputusan": [],
+      "dibuatPada": "2026-12-14T17:32:45.587Z",
+      "diperbaruiPada": "2026-12-14T17:32:45.587Z",
+      "isDataUji": false
+    },
+    {
+      "id": "pgj-1",
+      "kodeTiket": "SPR-2026-0001",
+      "peminjamId": "usr-peminjam-1",
+      "peminjamNama": "Muhammad Zaydan Har A",
+      "peminjamNimNidn": "A12.2023.07105",
+      "peminjamEmail": "a12.2023.07105@mhs.dinus.ac.id",
+      "peminjamUnit": "HMPS Sistem Informasi - FIK",
+      "ruanganId": "rng-h34",
+      "mulai": "2026-12-15T13:00:00+07:00",
+      "selesai": "2026-12-15T16:00:00+07:00",
+      "namaKegiatan": "Workshop Desain Sistem & UI/UX HMPS SI",
+      "keperluan": "Pelatihan perancangan antarmuka web bagi mahasiswa semester 3 dan 5.",
+      "jumlahPeserta": 65,
+      "status": "DISETUJUI",
+      "dokumen": {
+        "id": "dok-1",
+        "pengajuanId": "pgj-1",
+        "namaBerkas": "Surat_Permohonan_Workshop_HMPS_SI.pdf",
+        "mimeType": "application/pdf",
+        "ukuranByte": 900,
+        "namaTersimpan": "seed-surat-pengajuan-01.pdf",
+        "diunggahPada": "2026-12-14T10:00:00+07:00"
+      },
+      "keputusanTerakhir": {
+        "id": "kep-1",
+        "pengajuanId": "pgj-1",
+        "adminId": "usr-admin-1",
+        "adminNama": "Drs. Hendro Wijanarko, M.Kom.",
+        "hasil": "DISETUJUI",
+        "alasan": "Jadwal tidak bentrok, kapasitas memenuhi, dan surat permohonan ditandatangani Pembina HMPS.",
+        "waktuKeputusan": "2026-12-14T14:20:00+07:00"
+      },
+      "riwayatKeputusan": [
+        {
+          "id": "kep-1",
+          "pengajuanId": "pgj-1",
+          "adminId": "usr-admin-1",
+          "adminNama": "Drs. Hendro Wijanarko, M.Kom.",
+          "hasil": "DISETUJUI",
+          "alasan": "Jadwal tidak bentrok, kapasitas memenuhi, dan surat permohonan ditandatangani Pembina HMPS.",
+          "waktuKeputusan": "2026-12-14T14:20:00+07:00"
+        }
+      ],
+      "dibuatPada": "2026-12-14T10:00:00+07:00",
+      "diperbaruiPada": "2026-12-14T14:20:00+07:00",
+      "isDataUji": true
+    },
+    {
+      "id": "pgj-2",
+      "kodeTiket": "SPR-2026-0002",
+      "peminjamId": "usr-peminjam-1",
+      "peminjamNama": "Muhammad Zaydan Har A",
+      "peminjamNimNidn": "A12.2023.07105",
+      "peminjamEmail": "a12.2023.07105@mhs.dinus.ac.id",
+      "peminjamUnit": "HMPS Sistem Informasi - FIK",
+      "ruanganId": "rng-g11",
+      "mulai": "2026-12-17T08:00:00+07:00",
+      "selesai": "2026-12-17T12:00:00+07:00",
+      "namaKegiatan": "Seminar Nasional Inovasi Sistem Informasi 2026",
+      "keperluan": "Seminar terbuka mahasiswa FIK bersama praktisi industri teknologi Semarang.",
+      "jumlahPeserta": 250,
+      "status": "DISETUJUI",
+      "dokumen": {
+        "id": "dok-2",
+        "pengajuanId": "pgj-2",
+        "namaBerkas": "Surat_Izin_Seminar_Nasional_G11.pdf",
+        "mimeType": "application/pdf",
+        "ukuranByte": 904,
+        "namaTersimpan": "seed-surat-pengajuan-02.pdf",
+        "diunggahPada": "2026-12-15T08:15:00+07:00"
+      },
+      "keputusanTerakhir": {
+        "id": "kep-bc9742d9",
+        "pengajuanId": "pgj-2",
+        "adminId": "usr-admin-1",
+        "adminNama": "Drs. Hendro Wijanarko, M.Kom.",
+        "hasil": "DISETUJUI",
+        "alasan": "Dokumen lengkap, kapasitas memenuhi, dan tidak ada bentrok jadwal. Disetujui untuk pengujian alur SIPERU.",
+        "waktuKeputusan": "2026-12-14T17:33:40.675Z"
+      },
+      "riwayatKeputusan": [
+        {
+          "id": "kep-bc9742d9",
+          "pengajuanId": "pgj-2",
+          "adminId": "usr-admin-1",
+          "adminNama": "Drs. Hendro Wijanarko, M.Kom.",
+          "hasil": "DISETUJUI",
+          "alasan": "Dokumen lengkap, kapasitas memenuhi, dan tidak ada bentrok jadwal. Disetujui untuk pengujian alur SIPERU.",
+          "waktuKeputusan": "2026-12-14T17:33:40.675Z"
+        }
+      ],
+      "dibuatPada": "2026-12-15T08:15:00+07:00",
+      "diperbaruiPada": "2026-12-14T17:33:40.675Z",
+      "isDataUji": true
+    },
+    {
+      "id": "pgj-3",
+      "kodeTiket": "SPR-2026-0003",
+      "peminjamId": "usr-peminjam-2",
+      "peminjamNama": "Nadia Kusuma Wardani",
+      "peminjamNimNidn": "A11.2023.14890",
+      "peminjamEmail": "a11.2023.14890@mhs.dinus.ac.id",
+      "peminjamUnit": "BEM Fakultas Ilmu Komputer",
+      "ruanganId": "rng-h51",
+      "mulai": "2026-12-16T11:00:00+07:00",
+      "selesai": "2026-12-16T13:00:00+07:00",
+      "namaKegiatan": "Rapat Kerja Pengurus BEM FIK",
+      "keperluan": "Koordinasi program kerja triwulan dan sinkronisasi agenda ormawa.",
+      "jumlahPeserta": 42,
+      "status": "MENUNGGU",
+      "dokumen": {
+        "id": "dok-3",
+        "pengajuanId": "pgj-3",
+        "namaBerkas": "Surat_Rapat_BEM_FIK_H51.pdf",
+        "mimeType": "application/pdf",
+        "ukuranByte": 901,
+        "namaTersimpan": "seed-surat-pengajuan-03.pdf",
+        "diunggahPada": "2026-12-15T09:10:00+07:00"
+      },
+      "keputusanTerakhir": null,
+      "riwayatKeputusan": [],
+      "dibuatPada": "2026-12-15T09:10:00+07:00",
+      "diperbaruiPada": "2026-12-15T09:10:00+07:00",
+      "isDataUji": true
+    },
+    {
+      "id": "pgj-4",
+      "kodeTiket": "SPR-2026-0004",
+      "peminjamId": "usr-peminjam-1",
+      "peminjamNama": "Muhammad Zaydan Har A",
+      "peminjamNimNidn": "A12.2023.07105",
+      "peminjamEmail": "a12.2023.07105@mhs.dinus.ac.id",
+      "peminjamUnit": "HMPS Sistem Informasi - FIK",
+      "ruanganId": "rng-h52",
+      "mulai": "2026-12-16T18:30:00+07:00",
+      "selesai": "2026-12-16T21:30:00+07:00",
+      "namaKegiatan": "Klinik Pemrograman Malam",
+      "keperluan": "Pendampingan tugas besar struktur data untuk angkatan 2025.",
+      "jumlahPeserta": 32,
+      "status": "DITOLAK",
+      "dokumen": {
+        "id": "dok-4",
+        "pengajuanId": "pgj-4",
+        "namaBerkas": "Draft_Surat_Klinik_Coding.pdf",
+        "mimeType": "application/pdf",
+        "ukuranByte": 906,
+        "namaTersimpan": "seed-surat-pengajuan-04.pdf",
+        "diunggahPada": "2026-12-14T11:30:00+07:00"
+      },
+      "keputusanTerakhir": {
+        "id": "kep-2",
+        "pengajuanId": "pgj-4",
+        "adminId": "usr-admin-1",
+        "adminNama": "Drs. Hendro Wijanarko, M.Kom.",
+        "hasil": "DITOLAK",
+        "alasan": "Lampiran surat izin kegiatan belum mencantumkan stempel resmi fakultas dan melebihi jam operasional.",
+        "waktuKeputusan": "2026-12-14T16:05:00+07:00"
+      },
+      "riwayatKeputusan": [
+        {
+          "id": "kep-2",
+          "pengajuanId": "pgj-4",
+          "adminId": "usr-admin-1",
+          "adminNama": "Drs. Hendro Wijanarko, M.Kom.",
+          "hasil": "DITOLAK",
+          "alasan": "Lampiran surat izin kegiatan belum mencantumkan stempel resmi fakultas dan melebihi jam operasional.",
+          "waktuKeputusan": "2026-12-14T16:05:00+07:00"
+        }
+      ],
+      "dibuatPada": "2026-12-14T11:30:00+07:00",
+      "diperbaruiPada": "2026-12-14T16:05:00+07:00",
+      "isDataUji": true
+    },
+    {
+      "id": "pgj-5",
+      "kodeTiket": "SPR-2026-0005",
+      "peminjamId": "usr-peminjam-1",
+      "peminjamNama": "Muhammad Zaydan Har A",
+      "peminjamNimNidn": "A12.2023.07105",
+      "peminjamEmail": "a12.2023.07105@mhs.dinus.ac.id",
+      "peminjamUnit": "HMPS Sistem Informasi - FIK",
+      "ruanganId": "rng-e32",
+      "mulai": "2026-12-18T13:00:00+07:00",
+      "selesai": "2026-12-18T15:00:00+07:00",
+      "namaKegiatan": "Diskusi Persiapan Lomba Gemastik",
+      "keperluan": "Pembekalan tim lomba UX dan pengembangan bisnis TIK.",
+      "jumlahPeserta": 28,
+      "status": "DRAF",
+      "dokumen": null,
+      "keputusanTerakhir": null,
+      "riwayatKeputusan": [],
+      "dibuatPada": "2026-12-14T17:31:03.087Z",
+      "diperbaruiPada": "2026-12-14T17:31:03.087Z",
+      "isDataUji": true
+    },
+    {
+      "id": "pgj-6",
+      "kodeTiket": "SPR-2026-0006",
+      "peminjamId": "usr-peminjam-1",
+      "peminjamNama": "Muhammad Zaydan Har A",
+      "peminjamNimNidn": "A12.2023.07105",
+      "peminjamEmail": "a12.2023.07105@mhs.dinus.ac.id",
+      "peminjamUnit": "HMPS Sistem Informasi - FIK",
+      "ruanganId": "rng-d21",
+      "mulai": "2026-12-18T15:30:00+07:00",
+      "selesai": "2026-12-18T17:00:00+07:00",
+      "namaKegiatan": "Pertemuan Perdana Panitia Dies Natalis",
+      "keperluan": "Pembentukan divisi acara dan logistik internal.",
+      "jumlahPeserta": 30,
+      "status": "DIBATALKAN",
+      "dokumen": null,
+      "keputusanTerakhir": {
+        "id": "kep-3",
+        "pengajuanId": "pgj-6",
+        "adminId": "usr-peminjam-1",
+        "adminNama": "Muhammad Zaydan Har A (Peminjam)",
+        "hasil": "DIBATALKAN",
+        "alasan": "Dibatalkan oleh peminjam karena perubahan agenda panitia.",
+        "waktuKeputusan": "2026-12-14T17:00:00+07:00"
+      },
+      "riwayatKeputusan": [
+        {
+          "id": "kep-3",
+          "pengajuanId": "pgj-6",
+          "adminId": "usr-peminjam-1",
+          "adminNama": "Muhammad Zaydan Har A (Peminjam)",
+          "hasil": "DIBATALKAN",
+          "alasan": "Dibatalkan oleh peminjam karena perubahan agenda panitia.",
+          "waktuKeputusan": "2026-12-14T17:00:00+07:00"
+        }
+      ],
+      "dibuatPada": "2026-12-14T09:00:00+07:00",
+      "diperbaruiPada": "2026-12-14T17:00:00+07:00",
+      "isDataUji": true
+    }
+  ],
+  "notifikasi": [
+    {
+      "id": "ntf-d32631fb",
+      "penggunaId": "usr-peminjam-1",
+      "pengajuanId": "pgj-2",
+      "judul": "Pengajuan SPR-2026-0002 DISETUJUI",
+      "pesan": "Peminjaman G-1-1 untuk \"Seminar Nasional Inovasi Sistem Informasi 2026\" disetujui oleh Drs. Hendro Wijanarko, M.Kom.. Catatan: Dokumen lengkap, kapasitas memenuhi, dan tidak ada bentrok jadwal. Disetujui untuk pengujian alur SIPERU.",
+      "dibaca": false,
+      "waktu": "2026-12-14T17:33:40.675Z"
+    },
+    {
+      "id": "ntf-1",
+      "penggunaId": "usr-peminjam-1",
+      "pengajuanId": "pgj-1",
+      "judul": "Pengajuan SPR-2026-0001 DISETUJUI",
+      "pesan": "Peminjaman Ruang Seminar FIK H-3-4 untuk Workshop Desain Sistem & UI/UX HMPS SI telah disetujui oleh BAUSP.",
+      "dibaca": false,
+      "waktu": "2026-12-14T14:20:00+07:00"
+    },
+    {
+      "id": "ntf-2",
+      "penggunaId": "usr-peminjam-1",
+      "pengajuanId": "pgj-4",
+      "judul": "Pengajuan SPR-2026-0004 DITOLAK",
+      "pesan": "Pengajuan ruang H-5-2 ditolak: Lampiran surat izin kegiatan belum mencantumkan stempel resmi fakultas.",
+      "dibaca": true,
+      "waktu": "2026-12-14T16:05:00+07:00"
+    }
+  ],
+  "logSinkronisasi": [
+    {
+      "id": "log-1",
+      "sumber": "SIAKAD UDINUS (Adaptor Bersyarat)",
+      "status": "BERSYARAT",
+      "pesan": "Integrasi langsung SIAKAD belum aktif pada mode prototipe. Menggunakan dataset jadwal akademik uji lokal tanpa mengubah data induk SIAKAD.",
+      "waktu": "2026-12-15T07:00:00+07:00"
+    },
+    {
+      "id": "log-2",
+      "sumber": "Impor Jadwal Perkuliahan CSV/Lokal",
+      "status": "BERHASIL",
+      "pesan": "Memuat 5 jadwal kuliah aktif data uji untuk pencegahan bentrok slot.",
+      "waktu": "2026-12-15T07:05:00+07:00"
+    }
+  ],
+  "pengaturan": {
+    "jedaWajibMenit": 0,
+    "izinkanBatalDisetujui": true,
+    "batasBatalDisetujuiJam": 24,
+    "maksLampiranMb": 5,
+    "tahunAkademikAktif": "2026/2027 Ganjil",
+    "catatanSsoSiakad": "Rancangan integrasi SSO UDINUS dan sinkronisasi SIAKAD bersifat bersyarat, mengikuti izin akses resmi PSI/TI UDINUS. Seluruh data di lingkungan ini adalah data uji lokal dan tidak mengubah data induk SIAKAD."
+  },
+  "tiketHelpdesk": [
+    {
+      "id": "tkt-1",
+      "penggunaId": "usr-peminjam-1",
+      "penggunaNama": "Muhammad Zaydan Har A",
+      "nimNidn": "A12.2023.07105",
+      "kategori": "Prosedur Lampiran Surat",
+      "subjek": "Format surat pengantar untuk acara himpunan mahasiswa",
+      "pesan": "Apakah surat permohonan ruang untuk kegiatan mingguan perlu tanda tangan Wakil Dekan III atau cukup Pembina HMPS?",
+      "status": "DITANGGAPI",
+      "tanggapan": "Untuk kegiatan internal prodi/HMPS cukup ditandatangani Ketua HMPS dan Dosen Pembina, lalu diunggah dalam format PDF pada Tahap 3.",
+      "dibuatPada": "2026-12-14T13:15:00+07:00"
+    }
+  ]
+}
